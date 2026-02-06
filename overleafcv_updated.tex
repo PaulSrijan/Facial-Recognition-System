@@ -1,0 +1,183 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{graphicx}
+
+\geometry{margin=0.75in}
+
+% Custom colors
+\definecolor{headercolor}{RGB}{52, 73, 94}
+\definecolor{sectioncolor}{RGB}{52, 73, 94}
+\definecolor{textcolor}{RGB}{44, 62, 80}
+\definecolor{skillcolor}{RGB}{236, 240, 241}
+\definecolor{skilltext}{RGB}{52, 73, 94}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\color{sectioncolor}
+}{}{0em}{}[\color{sectioncolor}\titlerule \vspace{-5pt}]
+
+\hypersetup{
+    colorlinks=false,
+    pdfborder={0 0 0},
+}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small #1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\skillbox}[1]{%
+  \colorbox{skillcolor}{\textcolor{skilltext}{\small \textbf{\strut #1 \strut}}}%
+}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{minipage}[t]{0.7\textwidth}
+    \raggedright
+    {\Huge \bfseries \color{headercolor} SRIJAN PAUL} \\
+    \vspace{8pt}
+    % {\large \color{headercolor} MERN STACK DEVELOPER} \\
+    \vspace{10pt}
+    \small \faPhone\ +91-9163564838 \\
+    \faMapMarker\ Kolkata, West Bengal \\
+    \faEnvelope\ \href{mailto:pauljohn4589@gmail.com}{pauljohn4589@gmail.com} \\
+    % \faLinkedin\ \href{https://www.linkedin.com/in/kartik-maity-268870258/}{LinkedIn} \\
+    \faCalendar\ DOB 15/09/2004 \\
+    \faUser\ Sex: Male
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.25\textwidth}
+    \raggedleft
+    \vspace{10pt}
+    % \includegraphics[width=4.5cm,height=4.5cm,keepaspectratio,clip]{profile_srijan.jpg}
+\end{minipage}
+
+%-----------SUMMARY-----------
+\section{SUMMARY}
+\small{Final-year B.Tech Computer Science student with strong programming proficiency and interest in Market Research \& Survey programming. Experienced in HTML5, CSS3, and web scripting with demonstrated ability to create user-friendly data collection systems. Proficient in Python, SQL, and database management with attention to quality and detail-oriented development approach. Strong communication skills with English fluency and proven ability to work under deadline pressure while maintaining high standards. am a good team member, committed, adaptable, and eager to contribute to impactful }
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {B.Tech}{08/2022 -- 06/2026}
+      {Budge Budge Institute Of Technology, CGPA 7.15}{Kolkata, West Bengal}
+    \resumeSubheading
+      {Higher Secondary (Class XII)}{2022}
+      {Kendriya Vidyalaya Cossipore, Percentage 82\%}{Kolkata, West Bengal}
+    \resumeSubheading
+      {Secondary (Class X)}{2020}
+      {Kendriya Vidyalaya Cossipore, Percentage 88.2\%}{Kolkata, West Bengal}
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Face Recognition Attendance System with Liveness Detection} \textit{Computer Vision \& AI Project}}{11/2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developed an automated attendance system using \textbf{OpenCV} and \textbf{face\_recognition} library for real-time face detection and recognition.}
+            \resumeItem{Implemented \textbf{Eye Aspect Ratio (EAR)} based liveness detection to prevent spoofing attacks using photos or videos.}
+            \resumeItem{Built a comprehensive \textbf{tkinter GUI} with multi-tab interface for live attendance, employee management, and records viewing.}
+            \resumeItem{Designed \textbf{SQLite database} integration for storing attendance records and employee data with automatic backup functionality.}
+            \resumeItem{Created intelligent quality assessment system providing real-time feedback on lighting conditions and face positioning.}
+            \resumeItem{Integrated \textbf{dlib} library for 68-point facial landmark detection enabling precise blink verification and anti-spoofing.}
+            \resumeItem{Achieved contactless attendance marking with duplicate prevention and comprehensive data export capabilities.}
+            \resumeItem{Implemented modular architecture with separate registration window and robust error handling for production deployment.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{TECHNICAL SKILLS}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \item \textbf{Programming Languages} \skillbox{PYTHON} \skillbox{JAVA} \skillbox{SQL}  
+    \item \textbf{Web Technologies} \skillbox{HTML5} \skillbox{CSS3} \skillbox{JavaScript (Basic)}
+    \item \textbf{Development Environment} \skillbox{Git} \skillbox{VS Code}
+    \skillbox{Jupyter Notebook} \skillbox{OpenCV}
+    \item \textbf{Database \& Tools} \skillbox{SQLite} \skillbox{Database Design} \skillbox{tkinter} \skillbox{Excel}
+    \item \textbf{Core Concepts} \skillbox{Data Structures \& Algorithms} \skillbox{OOP} \skillbox{Quality Assurance}  
+\end{itemize} 
+
+%-----------COURSEWORK-----------
+\section{COURSEWORK}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \item \begin{minipage}[t]{0.48\textwidth}
+        \textbf{\faBook\ Core Computer Science} \\
+        \small{• Data Structures and Algorithms} \\
+        \small{• Object Oriented Programming} \\
+        \small{• Operating Systems} \\
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \textbf{\faDatabase\ Database \& Networks} \\
+        \small{• Database Management Systems (DBMS)} \\
+        \small{• Computer Networks} \\
+    \end{minipage}
+\end{itemize}
+
+\end{document}

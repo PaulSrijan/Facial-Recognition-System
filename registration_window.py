@@ -8,6 +8,7 @@ import os
 from datetime import datetime
 from PIL import Image, ImageTk
 from liveness_detection import LivenessDetector
+from database import write_audit_log
 
 class RegistrationWindow:
     
@@ -611,6 +612,9 @@ class RegistrationWindow:
             # Update parent GUI data
             self.parent_gui.data = data
             
+            write_audit_log('REGISTER_EMPLOYEE', emp_name,
+                            details=f'{len(self.captured_images)} photos captured')
+
             # Success message
             messagebox.showinfo("Registration Complete!", 
                               f"🎉 Employee '{emp_name}' registered successfully!\n\n"
